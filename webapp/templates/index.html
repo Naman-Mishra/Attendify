@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Attendify — Attendance Dashboard</title>
+  <meta name="description" content="Attendify attendance management dashboard: live attendance, students, analytics and face terminal.">
+  <meta name="theme-color" content="#f4f5f9" id="theme-color">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/app.css?v={{ asset_version }}">
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem('attendify.theme') || 'system';
+        var dark = pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#08090d' : '#f5f6fa');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div id="app">
+    <div class="boot-screen">
+      <div class="boot-mark">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+      </div>
+      <div class="boot-name">Attendify</div>
+      <div class="boot-bar"><span></span></div>
+    </div>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div style="padding:32px;font-family:system-ui">Attendify needs JavaScript enabled to run this dashboard.</div>
+  </noscript>
+  <script type="module" src="/static/js/app.js?v={{ asset_version }}"></script>
+</body>
+</html>

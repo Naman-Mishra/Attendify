@@ -1,0 +1,68 @@
+Collecting insightface
+  Downloading insightface-2.2-py3-none-any.whl (1.2 MB)
+     ---------------------------------------- 1.2/1.2 MB 628.9 kB/s eta 0:00:00
+Collecting onnxruntime
+  Using cached onnxruntime-1.32.0-cp311-cp311-win_amd64.whl (16.7 MB)
+Collecting opencv-python
+  Using cached opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl (48.0 MB)
+Collecting numpy<2.0,>=1.24
+  Using cached numpy-1.26.4-cp311-cp311-win_amd64.whl (15.8 MB)
+Collecting onnx>=1.13
+  Downloading onnx-1.24.0-cp311-cp311-win_amd64.whl (3.1 MB)
+     ---------------------------------------- 3.1/3.1 MB 228.0 kB/s eta 0:00:00
+Collecting tqdm
+  Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+     -------------------------------------- 80.3/80.3 kB 203.7 kB/s eta 0:00:00
+Collecting requests
+  Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting scipy
+  Using cached scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+Collecting scikit-image
+  Using cached scikit_image-0.26.0-cp311-cp311-win_amd64.whl (11.9 MB)
+Collecting flatbuffers
+  Downloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Collecting protobuf>=4.25.8
+  Downloading protobuf-7.37.1-cp310-abi3-win_amd64.whl (473 kB)
+     ------------------------------------ 473.7/473.7 kB 203.1 kB/s eta 0:00:00
+Collecting opencv-python
+  Using cached opencv_python-5.0.0.93-cp37-abi3-win_amd64.whl (44.0 MB)
+  Using cached opencv_python-4.14.0.94-cp37-abi3-win_amd64.whl (41.2 MB)
+  Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl (40.2 MB)
+  Using cached opencv_python-4.13.0.90-cp37-abi3-win_amd64.whl (40.2 MB)
+  Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl (39.0 MB)
+  Using cached opencv_python-4.11.0.86-cp37-abi3-win_amd64.whl (39.5 MB)
+Collecting ml_dtypes>=0.5.4
+  Using cached ml_dtypes-0.7.0-cp311-cp311-win_amd64.whl (462 kB)
+Collecting charset_normalizer<4,>=2
+  Using cached charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl (212 kB)
+Collecting idna<4,>=2.5
+  Downloading idna-3.22-py3-none-any.whl (70 kB)
+     -------------------------------------- 70.7/70.7 kB 215.0 kB/s eta 0:00:00
+Collecting urllib3<3,>=1.26
+  Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+     ------------------------------------ 137.4/137.4 kB 193.8 kB/s eta 0:00:00
+Collecting certifi>=2023.5.7
+  Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting networkx>=3.0
+  Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Collecting pillow>=10.1
+  Using cached pillow-13.0.0-cp311-cp311-win_amd64.whl (7.3 MB)
+Collecting imageio!=2.35.0,>=2.33
+  Downloading imageio-2.39.0-py3-none-any.whl (328 kB)
+     ------------------------------------ 328.9/328.9 kB 210.2 kB/s eta 0:00:00
+Collecting tifffile>=2022.8.12
+  Using cached tifffile-2026.3.3-py3-none-any.whl (243 kB)
+Collecting lazy-loader>=0.4
+  Using cached lazy_loader-0.6-py3-none-any.whl (8.8 kB)
+Collecting colorama
+  Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting ml_dtypes>=0.5.4
+  Using cached ml_dtypes-0.6.0-cp311-cp311-win_amd64.whl (433 kB)
+  Using cached ml_dtypes-0.5.4-cp311-cp311-win_amd64.whl (210 kB)
+Installing collected packages: flatbuffers, urllib3, protobuf, pillow, packaging, numpy, networkx, idna, colorama, charset_normalizer, certifi, tqdm, tifffile, scipy, requests, opencv-python, onnxruntime, ml_dtypes, lazy-loader, imageio, scikit-image, onnx, insightface
+Successfully installed certifi-2026.11.20 charset_normalizer-3.5.3 colorama-0.4.6 flatbuffers-26.12.11 idna-3.22 imageio-2.39.0 insightface-2.2 lazy-loader-0.6 ml_dtypes-0.5.4 networkx-3.6.1 numpy-1.26.4 onnx-1.24.0 onnxruntime-1.32.0 opencv-python-4.11.0.86 packaging-26.4 pillow-13.0.0 protobuf-7.37.1 requests-2.34.2 scikit-image-0.26.0 scipy-1.17.1 tifffile-2026.3.3 tqdm-4.70.2 urllib3-2.8.1
+
+[notice] A new release of pip available: 22.3 -> 26.3.1
+[notice] To update, run: C:\Users\mishr\Downloads\attendance\venv\Scripts\python.exe -m pip install --upgrade pip

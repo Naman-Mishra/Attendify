@@ -1,0 +1,6 @@
+/* Attendify · stylesheet entry point (imports are bundled by the browser) */
+@import url('/static/css/tokens.css?v=1');
+@import url('/static/css/layout.css?v=1');
+@import url('/static/css/components.css?v=1');
+@import url('/static/css/pages.css?v=1');
+@import url('/static/css/pages2.css?v=1');
